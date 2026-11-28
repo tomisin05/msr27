@@ -1,0 +1,24 @@
+{
+  "database": "agent_skills_sample\\agent_skills_sample.db",
+  "repository_count": 729,
+  "skill_count": 1722,
+  "pair_count": 1364,
+  "inclusion": "nonempty name and description; dedup_primary=1; repository has 2-5 eligible skills",
+  "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "bertscore_model": "bert-base-multilingual-cased",
+  "score_columns": [
+    "title_char_tfidf",
+    "description_word_tfidf",
+    "activation_word_tfidf",
+    "description_embedding_cosine",
+    "activation_embedding_cosine",
+    "description_bertscore_f1",
+    "activation_bertscore_f1"
+  ],
+  "transformer_status": {
+    "requested": true,
+    "embedding": "completed",
+    "bertscore": "completed"
+  },
+  "warning": "candidate_rank_score is a percentile ensemble for review prioritization, not a validated confusion score"
+}

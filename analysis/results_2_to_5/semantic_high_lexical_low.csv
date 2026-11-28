@@ -1,0 +1,2 @@
+﻿repo_full_name,name_a,name_b,candidate_rank_score,title_char_tfidf,description_word_tfidf,description_embedding_cosine,description_bertscore_f1,activation_embedding_cosine,activation_bertscore_f1,n_measures_top_decile
+SocialBoost1201/Animo,meta-skill-manager,skill-manager,0.7185798072894848,0.8375521927055308,0.0,0.7288231253623962,0.7594805,0.7288231253623962,0.76185745,5

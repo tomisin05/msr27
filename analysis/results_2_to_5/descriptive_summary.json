@@ -1,0 +1,22 @@
+{
+  "repositories": 729,
+  "skills": 1722,
+  "pairs": 1364,
+  "repo_size_counts": {
+    "2": 551,
+    "3": 113,
+    "4": 44,
+    "5": 21
+  },
+  "exact_normalized_title_pairs": 2,
+  "exact_clean_description_pairs": 5,
+  "multi_measure_high_pairs": 118,
+  "repositories_with_multi_measure_high_pair": 85,
+  "semantic_high_lexical_low_pairs": 1,
+  "lexical_high_semantic_low_pairs": 0,
+  "empty_activation_skills": 1,
+  "activation_differs_from_description": 655,
+  "spearman_description_tfidf_vs_embedding": 0.5317224479009591,
+  "spearman_description_tfidf_vs_bertscore": 0.5073201250515087,
+  "spearman_description_embedding_vs_bertscore": 0.4720372430267995
+}
