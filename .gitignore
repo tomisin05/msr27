@@ -17,5 +17,3 @@ __pycache__/
 specmine/specmine-zenodo/data/
 specmine/specmine-zenodo/data_csv/
 
-# Generated analysis output
-analysis/results_*/
