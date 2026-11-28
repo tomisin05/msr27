@@ -1,0 +1,21 @@
+# Python environments and caches
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+
+# Databases and datasets
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+*.sql.gz
+*.jsonl
+*.jsonl.gz
+
+# Dataset directories
+specmine/specmine-zenodo/data/
+specmine/specmine-zenodo/data_csv/
+
+# Generated analysis output
+analysis/results_*/
